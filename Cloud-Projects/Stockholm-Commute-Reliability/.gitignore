@@ -1,0 +1,11 @@
+﻿.env
+.env.*
+!.env.example
+
+target/
+dbt_packages/
+logs/
+*.log
+__pycache__/
+.venv/
+venv/
