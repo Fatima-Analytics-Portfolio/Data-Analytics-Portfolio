@@ -32,7 +32,9 @@ def clean_data(df):
 # ============================================
 # Load data
 # ============================================
-df = pd.read_csv('sales_data.csv')
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+df = pd.read_csv(os.path.join(BASE_DIR, 'sales_data.csv'))
 df = clean_data(df)
 
 # ============================================
