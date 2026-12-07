@@ -12,4 +12,4 @@ An interactive sales analytics dashboard developed using Python and Streamlit.
 - Data Analysis
 - Data Visualization
 
-[View Live Dashboard](https://sales-dashboard-gujinrevfx87tjweoloqms.streamlit.app/)
+[View Live Dashboard](https://ai-powered-bi-portfolio-pxpshy8fqhcdgynepgdutt.streamlit.app/)
