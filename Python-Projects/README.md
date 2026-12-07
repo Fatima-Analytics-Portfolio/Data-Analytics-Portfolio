@@ -12,6 +12,4 @@ An interactive sales analytics dashboard developed using Python and Streamlit.
 - Data Analysis
 - Data Visualization
 
-[View Project](https://sales-dashboard-gujinrevfx87tjweoloqms.streamlit.app)
-
-More Python projects coming soon!
+[View Live Dashboard](https://sales-dashboard-gujinrevfx87tjweoloqms.streamlit.app/)
