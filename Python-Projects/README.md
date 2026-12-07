@@ -12,6 +12,6 @@ An interactive sales analytics dashboard developed using Python and Streamlit.
 - Data Analysis
 - Data Visualization
 
-[View Project](https://github.com/Fatima-Analytics-Portfolio/sales-dashboard)
+[View Project](https://sales-dashboard-gujinrevfx87tjweoloqms.streamlit.app)
 
 More Python projects coming soon!
