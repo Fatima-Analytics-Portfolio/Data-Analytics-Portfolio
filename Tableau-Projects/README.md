@@ -8,5 +8,5 @@ An interactive Tableau dashboard focused on sales analysis and business performa
 
 **Platform:** Tableau Public
 
-https://public.tableau.com/views/AdventureWorksSalesAnalysis_17446623634860/Overview?utm_source=chatgpt.com
+https://public.tableau.com/views/AdventureWorksSalesAnalysis_17446623634860/Overview
 
