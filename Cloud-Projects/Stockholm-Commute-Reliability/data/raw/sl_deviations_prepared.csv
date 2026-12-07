@@ -1,0 +1,480 @@
+﻿deviation_case_id,created,modified,publish_from,publish_upto,publication_status,message_language,message_header,message_details,transport_mode,line_designations,stop_areas
+93075231,2024-01-03T07:45:54.66+01:00,2024-01-03T07:45:54.66+01:00,2024-01-03T07:45:54.647+01:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"Buss linje 819, 823 och 824 stannar inte vid Södergården från och med 2023-12-09 på grund av kommande vägarbete.  Resenärer hänvisas till hållplats Kumla skola. Detta gäller i båda riktningar och beräknas pågå till och med 2026.",BUS,819; 823; 824,Södergården
+7111355,2026-03-27T11:33:01.48+01:00,2026-03-27T11:33:01.48+01:00,2026-03-27T11:33:01.46+01:00,2027-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"Buss linje 506 stannar inte vid Solna buissnes park från och med 2025-06-09 på grund av vägarbete.
+
+Resenärer hänvisas till hållplats Vintergatan.
+
+Detta beräknas pågå till och med 2027-12-31.",BUS,506,Solna Business Park
+8813250,2025-10-31T15:15:06.223+01:00,2025-10-31T15:15:06.223+01:00,2025-10-31T15:15:06.22+01:00,2026-12-01T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats.,"Hållplats Eknäs flyttas p.g.a. vägarbete på Riksväg 77.
+I riktning Uppsala/Gottröra flyttas hållplatsen 140 meter fram och i riktning mot Norrtälje/Rimbo flyttas den cirka 240 meter bakåt.
+
+Detta gäller t.o.m. 2026-11-30.",BUS,646; 677,Eknäs
+8887908,2025-11-06T08:07:49.763+01:00,2025-11-06T08:07:49.763+01:00,2025-11-06T08:07:49.757+01:00,2027-01-01T05:44:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,"Hållplats Sätra prästgård tillfälligt flyttad 45 meter framåt pga potthål och svårighet att angöra hållplatsen.
+
+Detta gäller fr.o.m. 2025-09-03 och tillsvidare.",BUS,607; 627; 697,Sätra prästgård
+9063869,2025-11-19T14:01:26.98+01:00,2025-11-19T14:01:26.98+01:00,2025-12-14T05:00:00+01:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Östertälje station flyttad,"Buss linje 783 mot Södertälje centrum avgår från hållplatsläge F vid Östertälje station  på grund av underhållsarbete.
+Buss linje 783 mot Nynäshamns station avgår från hållplats E. Detta ska pågå tills vidare.",BUS,783,Östertälje station
+9339103,2025-12-09T13:48:03.463+01:00,2025-12-09T13:48:03.463+01:00,2025-12-14T05:00:00+01:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 405, 409, 410, 411, 413, 414, 420, 422, 469, 492, 496 och 497 stannar inte vid Sickla västra på grund av vägarbete. Resenärer hänvisas till hållplats Sickla bro.",BUS,405; 409; 410; 411; 413; 414; 420; 422; 469; 492; 496; 497,Sickla västra
+9439979,2025-12-16T20:12:33.353+01:00,2025-12-16T20:12:33.353+01:00,2025-12-18T07:00:00+01:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Häggvik södra flyttad,"Hållplats Häggvik södra är flyttad 80 meter framåt i färdriktningen mot Sollentuna från och med 2025-12-18 pga vägarbete.
+Detta planeras pågå till och med 2026-12-31.",BUS,514,Häggvik södra
+9738187,2026-01-09T10:43:46.66+01:00,2026-01-09T10:43:46.66+01:00,2026-01-09T10:43:46.66+01:00,2026-12-15T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Strandbergsgatan flyttad,"Hållplats Strandbergsgatan är flyttad 110 meter bakåt i färdriktningen för buss linje 56 mot Stora Essingen och 74 mot Sickla udde från och med 2024-11-11 pga vägarbete.
+Detta planeras pågå till och med 2026-12-15.",BUS,56; 74,Strandbergsgatan
+10301106,2026-02-16T11:51:45.333+01:00,2026-02-16T11:51:45.333+01:00,2026-02-23T04:00:00+01:00,2026-12-12T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Ny starthållplats,"Avgår från Rudsjöterrassen hållplats K på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken.",BUS,824; 830; 834; 839; 840,
+10301133,2026-02-16T11:55:23.95+01:00,2026-02-16T11:55:23.95+01:00,2026-02-23T04:00:00+01:00,2026-12-12T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Ny starthållplats,"Avgår från Rudsjöterrassen hållplats J på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken.",BUS,826; 865,
+10557880,2026-03-09T08:12:17.35+01:00,2026-03-09T08:12:17.35+01:00,2026-03-09T08:12:17.323+01:00,2027-02-04T09:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Elektravägen inställd  pga vägarbete,"Hållplats Elektravägen inställd, hållplats Västberga gårdsväg  flyttad tom februari 2027",BUS,803,Bergfoten; Bollmoraberg; Hökarängen; Juliaborg; Kontrollvägen; Masten; Prästgårdsgärdet; Stallarholmsvägen; Söndagsvägen; Telefonplan; Tellusborgsvägen; Tyresö centrum; Töresjövägen; Västberga gårdsväg; Västberga kyrkogårdsväg; Älvsjö station
+10589283,2026-03-11T14:14:51.247+01:00,2026-03-11T14:14:51.247+01:00,2026-04-07T05:00:00+02:00,2026-12-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttas,Hållplats Mårbackagatan för linje 184 mot Farsta centrum  flyttas till den nybyggda hållplatsen på Magelundsvägen i anslutning till pendeltågets östra uppgång.,BUS,184,
+10594378,2026-03-11T20:28:37.737+01:00,2026-03-11T20:28:37.737+01:00,2026-03-16T05:00:00+01:00,2027-01-29T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttas,Tyresö centrum får ett tillfälligt hållplats på Bollmoravägen pga vägarbete.,BUS,824; 840,
+10618533,2026-03-13T15:26:21.217+01:00,2026-03-13T15:26:21.217+01:00,2026-03-16T04:19:00+01:00,2026-12-31T16:12:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,"Linje 873, 875 och 890 från hållplatsläge H flyttas till Bollmoravägen södra. Se anslag.",BUS,873; 875; 890,Tyresö centrum
+10618545,2026-03-13T15:27:37.667+01:00,2026-03-13T15:27:37.667+01:00,2026-03-16T04:00:00+01:00,2026-12-31T16:22:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,Linje 491 och 802 från hållplatsläge I flyttas till Bollmoravägen södra. Se anslag.,BUS,491; 802,Tyresö centrum
+10618678,2026-03-13T15:36:43.19+01:00,2026-03-13T15:36:43.19+01:00,2026-03-16T04:00:00+01:00,2026-12-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,"Linje 491, 813C och 873 från hållplatsläge F flyttas till Myggdalsvägen. Se anslag.",BUS,491; 813; 873,Tyresö centrum
+10618732,2026-03-13T15:39:53.813+01:00,2026-03-13T15:39:53.813+01:00,2026-03-16T04:00:00+01:00,2026-12-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,Linje 840 och 813C från hållplatsläge E flyttas till Bollmoravägen norra.,BUS,813,Tyresö centrum
+10618811,2026-03-13T15:43:06.36+01:00,2026-03-13T15:43:06.36+01:00,2026-03-16T04:00:00+01:00,2026-12-31T16:40:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,"Linje 819, 824, 875 och 890 från hållplatsläge G flyttas till Bollmoravägen norra.",BUS,819; 875; 890,Tyresö centrum
+10625742,2026-03-14T08:47:23.203+01:00,2026-03-14T08:47:23.203+01:00,2026-03-16T07:00:00+01:00,2027-08-27T23:59:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats Bollen  mot Dubo flyttad 100 meter bakåt.,"Hållplats Bollen är flyttad 100 meter bakåt  för linje 952 mot Duvbo  från och med 2026-03-16 kl 07:00 pga  husbyggnation.
+Detta planeras pågå till och med 2027-08-27.",BUS,952,Bollen
+10641575,2026-03-16T07:00:02.683+01:00,2026-03-16T07:00:02.683+01:00,2026-03-16T07:00:02.677+01:00,2026-12-31T16:43:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad start & slut hållplats,Linje 812C stannar inte vid Tyresö Centrum under tiden arbetet pågår. Nyboda skola blir tillfällig start- och sluthållplats.,BUS,812,Bollmoraberg; Tyresö centrum
+10674192,2026-03-18T12:58:04.71+01:00,2026-03-18T12:58:04.71+01:00,2026-03-18T12:58:04.707+01:00,2026-12-12T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Ny sluthållplats,"Ankommer Rudsjöterrassen hållplats K på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken.",BUS,826; 865,
+10674266,2026-03-18T13:08:18.3+01:00,2026-03-18T13:08:18.3+01:00,2026-03-23T05:00:00+01:00,2026-12-12T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Ny sluthållplats,"Ankommer Rudsjöterrassen hållplats J  på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken",BUS,824; 830; 834; 839,
+10683085,2026-03-19T05:40:31.38+01:00,2026-03-19T05:40:31.38+01:00,2026-03-23T05:00:00+01:00,2026-12-12T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Ny sluthållplats,"Linje 824, 830, 834, 839 och 840 ankommer Rudsjöterrassen hållplats J  på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken",BUS,830; 834; 839,
+10684489,2026-03-20T11:08:42.493+01:00,2026-03-20T11:08:42.493+01:00,2026-03-20T11:08:42.487+01:00,2026-12-12T23:50:00+01:00,IN_PUBLISH_WINDOW,sv,Ny sluthållplats,"Linje 824, 830, 834, 839 och 840  ankommer Rudsjöterrassen hållplats J  på grund av att Handens bussterminal är avstängd. 
+Orsaken är byggnadsarbeten ovanpå bussterminalen som påverkar busstrafiken.",BUS,824; 830; 834; 839; 840,
+10753969,2026-03-25T05:48:34.84+01:00,2026-03-25T05:48:34.84+01:00,2026-03-25T05:48:34.837+01:00,2026-12-01T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,"Hållplats flyttad till Vätövägen.
+Detta gäller t.o.m. 2026-11-30.",BUS,651; 969,Rodengymnasiet
+10401561,2026-04-08T08:46:37.073+02:00,2026-04-08T08:46:37.073+02:00,2026-04-08T08:46:37.067+02:00,2027-02-24T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Från 9 mars är hållplats Elektravägen avstängd för linje
+141 i båda riktningarna. Resenärer hänvisas till
+hållplats Kontrollvägen på Västbergavägen eller till
+hållplats Västberga gårdsväg.
+
+Hållplats Västberga gårdsväg är flyttad i båda
+riktningarna till ett nytt läge på Västberga gårdsväg.
+Linje 165 trafikerar hållplatserna som vanligt.
+
+Orsaken är omlagd körväg på grund av vägarbete på
+Elektravägen. Arbetet beräknas pågå till och med
+24 februari 2027.
+
+Sök din resa på sl.se eller i SL-appen.",BUS,141,
+11108089,2026-04-24T05:48:44.41+02:00,2026-04-24T05:48:44.41+02:00,2026-04-24T18:00:00+02:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Danderyds sjukhus flyttad,"Hållplats Danderyds sjukhus är flyttad 10 meter framåt i färdriktningen för buss linje 157 mot Lunda industri, 508 mot Karolinska sjukhuset och 509 mot Tomteboda postterminalen från och med 2026-04-24 kl 18:00 pga framkomlighetsproblem.
+Detta planeras pågå till och med 2026-12-31.",BUS,157; 508; 509,Danderyds sjukhus
+11143771,2026-04-28T11:52:16.39+02:00,2026-04-28T11:52:16.39+02:00,2026-04-28T11:52:16.377+02:00,2028-04-30T23:59:00+02:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 113 mot Blackebergs gård-Solna centrum, 122 mot Spånga - Hagaplan, 129 mot Solna centrum, 196 mot Stockholm C-Hjulsta, 512 mot Spånga station-Solna centrum och 930 mot Solna stannar inte vid Löfströms allé på grund av vägarbete från och med 2026-04-27 kl 14:52.
+Detta gäller till och med 2028-04-30 kl 23:59.
+Du kan resa från hållplats Sundbybergs torg eller Humblegatan",BUS,113; 122; 129; 196; 30; 512,Löfströms allé
+11319333,2026-05-12T15:12:15.943+02:00,2026-05-12T15:12:15.943+02:00,2026-06-19T05:00:00+02:00,2026-12-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 703, 710, 742 och 744 stannar inte vid Norrgårdsvägen sedan  kl.05:00 pga vägarbete. Detta beräknas pågå till ca kl.23:59",BUS,703; 710; 742; 744,
+11403805,2026-05-20T04:20:11.433+02:00,2026-05-20T04:20:11.433+02:00,2026-05-20T04:20:11.427+02:00,2026-12-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,"Linje 816, 819, 821 och 823 Avgår från läge C, som flyttas till utanför Pressbyrån i Tyresö Centrum.",BUS,816; 819; 821; 823,Tyresö centrum
+11403885,2026-05-20T04:27:27.363+02:00,2026-05-20T04:27:27.363+02:00,2026-05-20T04:27:27.363+02:00,2026-12-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Nytt hållplatsläge,"Linje 803, avgår från läge A, som flyttas till andra sidan gatan cirka 25 meter bakom läge C vid Tyresö Centrum.",BUS,803,Tyresö centrum
+11441498,2026-05-22T17:54:08.223+02:00,2026-05-22T17:54:08.223+02:00,2026-05-22T17:54:08.22+02:00,2027-04-30T23:30:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats Andersvägen flyttad,"Hållplats Andersvägen är flyttad 25 meter framåt  i färdriktningen för buss linje 513 från och med 2026-05-25 pga framkomlighetsproblem.
+Detta planeras pågå till och med 2027-04-30.",BUS,513,Andersvägen
+11550996,2026-06-01T06:02:18.223+02:00,2026-06-01T06:02:18.223+02:00,2026-06-01T07:00:00+02:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Ballongberget flyttad permanent,"Hållplats Ballongberget är flyttad närmare pendeltågsstationen och byter samtidigt namn till Solna station norra för buss linje 519 från och med 2026-06-01 kl 07:00 .
+.",BUS,519,Solna station norra
+11643456,2026-06-08T07:00:59.63+02:00,2026-06-08T07:00:59.63+02:00,2026-06-08T07:00:59.623+02:00,2026-12-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttad,"Hållplats flyttad cirka 190 meter bakåt p.g.a. vägarbete.
+Gäller 2026-03-18-- 2026-12-31.",BUS,646; 677,Håkansberg
+11738394,2026-06-15T12:44:57.673+02:00,2026-06-15T12:44:57.673+02:00,2026-06-19T05:00:00+02:00,2026-12-18T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 93 mot Jarlaberg stannar inte vid Nacka strand på grund av vägarbete från och med 2026-06-19.
+Detta gäller till och med 2026-12-18.
+Du kan resa från hållplats en tillfällig hållplats på Agustendalsvägen.",BUS,93,Nacka strand
+11823771,2026-06-23T16:06:49.343+02:00,2026-06-23T16:06:49.343+02:00,2026-07-01T00:00:00+02:00,2027-07-01T23:59:00+02:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Onsdag 1 juli - tillsvidare får linje 179 en omlagd körväg i riktning mot Vällingby mellan Tensta och Spånga på grund av nya dispensregler på spångaviadukt över Västra Stambanan.
+
+Mot Vällingby: Efter hållplats Sotingeplan -Tenstavägen-Bergslagsvägen-Avestagatan-Bromstensvägen-Spånga station. 
+Indragen hållplats Spånga Idrottsplats.
+
+Mot Sollentuna: Ordinarie körväg.
+
+",BUS,179,Spånga idrottsplats
+11843803,2026-06-25T15:50:19.223+02:00,2026-06-25T15:50:19.223+02:00,2026-07-01T00:00:00+02:00,2027-07-01T23:59:00+02:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Onsdag 1 Juli - tillsvidare får linje 514 och 514X en omlagd körväg på grund av nya dispensregler på Spångaviadukten över västra stambanan.
+
+Start och sluthållsplats: Enbacksskolan.
+
+Indragen hållplats Spånga station, Solhöjden, Spånga IP.
+
+Sträckan mellan hållplats Enbacksskolan och Spånga station kommer att trafikeras av skyttelbussar med oregelbundna tider som synkas med linje 514 och 514X.",BUS,514,
+11845050,2026-06-25T15:24:08.58+02:00,2026-06-25T15:24:08.58+02:00,2026-06-29T07:00:00+02:00,2026-11-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Mälartorget flyttad,"Hållplats Mälartorget är flyttad 15 meter bakåt i färdriktningen för buss linje 3 mot Karolinska sjukhuset och 53 mot Karolinska inst från och med 2026-06-29 pga vägarbete.
+Detta planeras pågå till och med 2026-11-30.",BUS,3; 53,Mälartorget
+8671089,2026-06-29T10:12:35.477+02:00,2026-06-29T10:12:35.477+02:00,2026-06-29T10:12:35.473+02:00,2027-06-29T23:55:00+02:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Buss linje 833 stannar inte vid Magelungsskolan och Ullerudsbacken sedan  2025-11-03 pga framkomlighetsproblem. Detta beräknas pågå till ca 2027-06-30,BUS,833,
+11910916,2026-07-02T11:15:43.887+02:00,2026-07-02T11:15:43.887+02:00,2026-07-03T05:00:00+02:00,2027-08-01T05:22:00+02:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Hållplats tillfälligt indragen.
+Resenärer hänvisas till hållplats Sätra.",BUS,607; 627; 697,Sätra prästgård
+11957663,2026-07-07T16:47:21.453+02:00,2026-07-07T16:47:21.453+02:00,2026-07-07T16:47:21.45+02:00,2026-12-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Västerhaninge station,Hållplats Västerhaninge station är flyttad från hållplats C till hållplats H för buss linje 844 mot Åbylund från och med 2026-07-07 på grund av underhåll. Detta planeras pågå till och med 2026-12-31.,BUS,844,
+11984446,2026-07-10T11:41:36.85+02:00,2026-07-10T11:41:36.85+02:00,2026-07-10T11:41:36.847+02:00,2038-01-18T03:14:00+01:00,IN_PUBLISH_WINDOW,sv,-,"OBS, avgår från läge P.",BUS,626,Danderyds sjukhus
+11988509,2026-07-13T13:57:45.167+02:00,2026-07-13T13:57:45.167+02:00,2026-07-13T13:57:45.157+02:00,2026-12-18T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Nacka strand,Hållplats Nacka strand är flyttad till Augustendalsvägen innan tunneln mot Nacka Forum för buss linje 443 mot Slussen och 465 mot Fisksätra från och med 2026-07-10 på grund av vägarbete. Detta planeras pågå till och med 2026-12-18.,BUS,443; 465,
+12177038,2026-08-02T11:37:34.113+02:00,2026-08-02T11:37:34.113+02:00,2026-08-02T11:37:34.11+02:00,2026-12-11T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 117 mot Spånga station stannar inte vid Sedumbacken på grund av vägarbete från och med 2026-08-03 kl 4:30.
+Detta gäller till och med 2026-12-11 kl 23:30.
+Resenärer hänvisas till hållplats Salixvägen ca 200 m bakåt i färdriktning.",BUS,117,Sedumbacken
+12184033,2026-08-03T09:40:01.747+02:00,2026-08-03T09:40:01.747+02:00,2026-08-03T22:00:00+02:00,2026-11-01T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 3 mot Södersjukhuset, 4 mot Gullmarsplan, 5 mot Liljeholmen och 94 mot Gullmarsplan stannar inte vid Fleminggatan på grund av vägarbete från och med 2026-08-03 kl 22:00.
+Detta gäller till och med 2026-11-01 kl 23:59.",BUS,3; 4; 5; 94,Fleminggatan
+12217611,2026-08-06T19:31:51.617+02:00,2026-08-06T19:31:51.617+02:00,2026-08-06T19:31:51.61+02:00,2026-12-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 1, 56, 61 och 91 stannar inte vid Västerbroplan på grund av vägarbete från och med 2026-08-05 kl 20:30.
+Detta gäller till och med 2026-12-31.
+För resanden med linje 1, 56 och 91 hänvisas till Fria Ukrainas plats och för resanden med linje 61 hänvisas till Mariebergsgatan.",BUS,1; 56; 61; 91,Västerbroplan
+12222651,2026-08-07T11:03:41.623+02:00,2026-08-07T11:03:41.623+02:00,2026-08-12T05:00:00+02:00,2026-10-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Fredriksbergsvägen,Hållplats Fredriksbergsvägen är flyttad ca 90 meter bakåt för buss linje 413 mot Talludden från och med 2026-08-12 på grund av vägarbete. Detta planeras pågå till och med 2026-10-31.,BUS,413,
+12222671,2026-08-07T11:07:46.82+02:00,2026-08-07T11:07:46.82+02:00,2026-08-12T05:00:00+02:00,2026-10-31T23:35:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Fredriksbergsvägen,Hållplats Fredriksbergsvägen är flyttad ca 180 meter framåt för buss linje 413 mot Björknäs från och med 2026-08-12 på grund av vägarbete. Detta planeras pågå till och med 2026-10-31.,BUS,413,
+12245112,2026-08-10T11:02:51.09+02:00,2026-08-10T11:02:51.09+02:00,2026-08-17T07:00:00+02:00,2027-06-30T23:30:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats Ulriksdals station flyttad,"Måndag 17 augusti kl. 07:00 -tillsvidareflyttas hållplatsen 
+Ulriksdal station i riktning mot Himlabacken och Tomteboda 
+postterminal cirka 150 meter framåt.",BUS,503,Ulriksdals station
+12245126,2026-08-10T11:04:45.787+02:00,2026-08-10T11:04:45.787+02:00,2026-08-17T07:00:00+02:00,2027-06-30T23:30:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats Ulriksdals idrottsplats flyttad,"Måndag 17 augusti kl. 07:00 -tillsvidareflyttas hållplatsen 
+Ulriksdal station i riktning mot Himlabacken och Tomteboda 
+postterminal cirka 150 meter framåt.",BUS,509,Ulriksdals idrottsplats
+12255686,2026-08-11T10:49:54.353+02:00,2026-08-11T10:49:54.353+02:00,2026-08-11T10:49:54.347+02:00,2027-01-31T05:22:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttad,"Hållplats flyttad cirka 50 meter bakåt p.g.a. vägarbete.
+Gäller 2026-08-03-- tillsvidare.",BUS,646; 677,Granbacken
+12262305,2026-08-12T04:55:24.91+02:00,2026-08-12T04:55:24.91+02:00,2026-08-12T09:00:00+02:00,2026-10-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 119 mot Spånga station stannar inte vid Backlöksvägen på grund av vägarbete från och med 2026-08-12 kl 9:00.
+Detta gäller till och med 2026-10-30 kl 17:00.
+Du kan resa från hållplats Odalgränd",BUS,119,Backlöksvägen
+12265126,2026-08-12T11:09:35.15+02:00,2026-08-12T11:09:35.15+02:00,2026-08-17T05:00:00+02:00,2027-01-31T05:22:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttad,"Hållplats tillfälligt flyttad till Uppsalavägen p.g.a. ombyggnad av busstorget.
+Gäller 2026-08-17 -- tillsvidare.",BUS,570; 579,Sigtuna busstation
+12265185,2026-08-12T11:23:33.383+02:00,2026-08-12T11:23:33.383+02:00,2026-08-17T05:00:00+02:00,2027-01-31T05:22:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttad,"Hållplats tillfälligt flyttad till Prästgatan p.g.a. ombyggnad av busstorget.
+Gäller 2026-08-17 -- tillsvidare.",BUS,570; 575,Sigtuna busstation
+11438065,2026-08-12T13:27:21.793+02:00,2026-08-12T13:27:21.793+02:00,2026-08-12T13:27:21.79+02:00,2026-11-30T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 835, 848 och 893 stannar inte vid Tungelsta skola sedan  05:00 pga vägarbete. Detta beräknas pågå till ca 23:59",BUS,835; 848; 893,
+12319698,2026-08-19T09:50:02.567+02:00,2026-08-19T09:50:02.567+02:00,2026-08-24T20:00:00+02:00,2026-11-03T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flytt mellan kl 20:00 - 05:00,"Måndag 24 augusti – tisdag 03 november kommer 
+hållplatserna Hemmesta vägskäl mellan Kl 20:00- 05:00 
+vara tillfälligt indragna. Trafikanterna hänvisas till 
+hållplatserna Näset i båda körriktningar.
+
+Detta för ett bygge av cykelbana.",BUS,436; 437; 438; 440; 474; 492,
+12326709,2026-08-19T19:13:48.21+02:00,2026-08-19T19:13:48.21+02:00,2026-08-21T05:00:00+02:00,2026-12-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Farsta strand,Hållplats Farsta strand är flyttad ut på Ullerudsbacken för buss linje 184 mot Farsta C via Farsta strand från och med 2026-08-21 på grund av vägarbete. Detta planeras pågå till och med 2026-12-31.,BUS,184,
+12453810,2026-08-31T11:06:34.81+02:00,2026-08-31T11:06:34.81+02:00,2026-09-01T04:00:00+02:00,2026-10-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,"Hållplats Träkvista flyttas framåt cirka 100 meter pga vägarbete. 
+Detta beräknas pågå till slutet av september 2027.",BUS,177; 340,
+12388104,2026-09-03T05:31:36.43+02:00,2026-09-03T05:31:36.43+02:00,2026-09-03T07:00:00+02:00,2027-10-01T23:30:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats Slussen läge C flyttad,"Hållplats Slussen läge C är tillfälligt flyttad till Hornsgatan för buss linje 57 mot Frösundavik och 76 mot Ropsten från och med 2026-09-03 kl 7:00 pga vägarbete.
+Detta planeras pågå till och med 2027-10-01.",BUS,57; 76,Slussen
+12495326,2026-09-03T07:55:22.44+02:00,2026-09-03T07:55:22.44+02:00,2026-09-08T05:00:00+02:00,2026-10-30T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Styrmannen,"Hållplats Styrmannen är flyttad cirka 50 meter bakåt till vändslingan  för buss linje 422 mot Slussen via Orminge-Sickla, 423 mot Glasbruksgatan, 425 mot Slussen och 492 mot Hemmesta via Evlinge från och med 2026-09-08 på grund av vägarbete. Detta planeras pågå till och med 2026-10-30.",BUS,422; 423; 425; 492,
+12529720,2026-10-02T08:54:59.093+02:00,2026-10-02T08:54:59.093+02:00,2026-10-02T08:54:59.09+02:00,2026-11-27T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Avstängd hiss i Trångsund,"Trångsund: Hissen mellan gångbron och gatuplan till bussar mot Skogås och Handen är avstängd sedan 2026-08-17 kl 4:00 på grund av underhållsarbete. 
+
+Hissen beräknas åter vara i drift 2026-11-27. 
+
+Du som är i behov av hiss kan istället använda hissen mellan gångbron och gatuplan mot Trångsunds centrum.
+
+
+Sök din resa på sl.se eller i appen för att se vilken väg som passar dig bäst. Välj bort pendeltåg som färdmedel under fliken Anpassa resefilter.
+
+Tillgänglighetsgarantin gäller. Det innebär att du som är helt beroende av att hissar eller rulltrappor fungerar för att kunna resa kan få hjälp med att resa vidare till en station där hissen fungerar.
+
+För mer information om tillgängligheten i Trångsund kan du kontakta SL på telefonnummer 020-120 20 22. Personal specialutbildad om tillgängligheten i SL-trafiken finns att nå dygnet runt, alla dagar i veckan.
+",TRAIN,43,Trångsund
+12541129,2026-09-07T13:42:01.637+02:00,2026-09-07T13:42:01.637+02:00,2026-09-07T13:42:01.63+02:00,2026-11-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Entré vid Östermalmstorg stängd,"Östermalmstorg: Entrén från Grev Turegatan är stängd på grund av underhållsarbete. 
+
+Endast hissen är tillgänglig vid entrén från Grev Turegatan, det går inte att använda trapporna. Vi hänvisar till entrén från Birger Jarlsgatan under pågående ombyggnation.
+
+Entrén kommer att vara stängd till och med november 2026. ",METRO,13; 14,Östermalmstorg
+9479260,2026-09-08T10:41:52.003+02:00,2026-09-08T10:41:52.003+02:00,2026-09-08T10:41:51.993+02:00,2026-11-30T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Norrskogsvägen,"Hållplats Norrskogsvägen är flyttad ca 40 meter framåt för buss linje 835 mot Västerhaninge station, 848 mot Västerhaninge station och 893 mot Stockholm C från och med 2026-01-28 på grund av vägarbete. Detta planeras pågå till och med 2026-11-30.",BUS,835; 848; 893,
+12589990,2026-09-11T10:41:55.557+02:00,2026-09-11T10:41:55.557+02:00,2026-09-21T05:00:00+02:00,2026-12-06T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Jernbergsgatan flyttad,"Hållplats Jernbergsgatan är flyttad ca 90 meter ifrån  för Närtrafiken linje 978 från och med 2026-09-21 på grund av vägarbete.
+
+Detta planeras pågå till och med 2026-12-06.",BUS,978,Jernbergsgatan
+12590031,2026-09-11T10:46:03.353+02:00,2026-09-11T10:46:03.353+02:00,2026-09-21T05:00:00+02:00,2026-12-06T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"Närtrafiken linje 978 stannar inte vid Gröna gatan och Erikshällsgatan från och med 2026-09-21 på grund av vägarbete.
+
+Hänvisas till hållplats Jernbergsgatan ( flyttad ca 90 meter ifrån ordinaire )
+
+Detta beräknas pågå till och med 2026-12-06.",BUS,978,Erikshällsgatan; Gröna gatan
+12511651,2026-09-11T10:58:43.907+02:00,2026-09-11T10:58:43.907+02:00,2026-09-14T05:00:00+02:00,2026-10-30T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Buss linje 161 stannar inte vid Örnsberg sedan  2026-09-14 pga vägarbete. Detta beräknas pågå till ca 2026-10-30  resenärer hänvisas till hållplats Fågeltorget.,BUS,161,
+12614263,2026-09-14T05:16:38.757+02:00,2026-09-14T05:16:38.757+02:00,2026-09-14T05:16:38.75+02:00,2027-09-30T05:00:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats tillfälligt flyttad,"Hållplats  Fågelsångsvägen i riktning mot Uthamra får tillfällig hållplats, cirka 60 meter framåt.",BUS,664,Fågelsångsvägen
+12618212,2026-09-14T11:00:08.2+02:00,2026-09-14T11:00:08.2+02:00,2026-09-21T05:00:00+02:00,2026-10-30T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Erstaviksbadet,"Hållplats Erstaviksbadet är flyttad ca 130 meter söder ut  för buss linje 926 mot Glasbruksgatan, 926 mot Solsidans station, 497 mot Saltsjöbaden och 497 mot Stockholm C från och med 2026-09-21 på grund av vägarbete. Detta planeras pågå till och med 2026-10-30.",BUS,26; 497,
+12431431,2026-09-15T04:29:40.703+02:00,2026-09-15T04:29:40.703+02:00,2026-09-15T04:29:40.69+02:00,2026-10-31T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Buss linje 509  stannar inte vid Västra skogen på grund av framkomlighetsproblem från och med 2026-08-28 kl 15:18.
+Detta gäller preliminärt till och med 2026-10-31 kl 23:30 och kan komma att ändras.",BUS,509,
+12641696,2026-09-16T06:39:06.677+02:00,2026-09-16T06:39:06.677+02:00,2026-09-16T06:39:06.677+02:00,2027-01-03T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Hållplats Glimmervägen mot Huddinge är indragen tills vidare.  pga vägarbete.,BUS,865,
+12644882,2026-09-16T10:41:35.02+02:00,2026-09-16T10:41:35.02+02:00,2026-10-01T05:00:00+02:00,2027-01-31T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Sockengränd,Hållplats Sockengränd är flyttad ca 130 meter bakåt  för buss linje 144 mot Älvsjö station och 791 mot Södertälje centrum från och med 2026-10-01 på grund av vägarbete. Detta planeras pågå till och med 2027-01-31.,BUS,144; 791,
+12645925,2026-09-16T12:52:08.67+02:00,2026-09-16T12:52:08.67+02:00,2026-09-16T12:52:08.667+02:00,2026-10-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 541 stannar inte vid Backlöksvägen sedan 12/8 på grund av vägarbete.
+pågå till 30/10 kl 17:00.",BUS,541,Backlöksvägen
+12645939,2026-09-16T12:53:23.497+02:00,2026-09-16T12:53:23.497+02:00,2026-09-22T07:00:00+02:00,2026-11-13T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Buss linje 517 och buss linje 517 mot Spånga station stannar inte vid Mariehamnsgatan sedan kl 7:00 på grund av vägarbete.,BUS,517,
+12646699,2026-09-16T14:26:53.317+02:00,2026-09-16T14:26:53.317+02:00,2026-09-22T07:00:00+02:00,2026-11-13T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 517 mot Spånga station stannar inte vid Mariehamnsgatan på grund av vägarbete från och med 2026-09-22 kl 7:00.
+Detta gäller till och med 2026-11-13 kl 17:00.
+Du kan resa från hållplats Akalla",BUS,517,Mariehamnsgatan
+12319208,2026-09-17T09:58:11.983+02:00,2026-09-17T09:58:11.983+02:00,2026-09-17T09:58:11.973+02:00,2026-10-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 53 mot Henriksdalsberget stannar inte vid Tegnérgatan och Norra Bantorget på grund av framkomlighetsproblem från och med 2026-06-01 kl 5:00.
+Detta gäller tillsvidare.",BUS,53,Norra Bantorget; Tegnérgatan
+12319219,2026-09-17T09:58:24.023+02:00,2026-09-17T09:58:24.023+02:00,2026-09-17T09:58:24.01+02:00,2026-10-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 53 mot Karolinska inst stannar inte vid Norra Bantorget på grund av framkomlighetsproblem från och med 2026-06-01 kl 5:00.
+Detta gäller tillsvidare.",BUS,53,Norra Bantorget
+12668609,2026-09-18T08:32:35.367+02:00,2026-09-18T08:32:35.367+02:00,2026-10-14T05:00:00+02:00,2027-09-18T23:55:00+02:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Buss linje 180 stannar inte vid Skarpa by sedan  2026-10-14 pga vägarbete. Detta beräknas pågå till ca 2027-11-30 gäller endast i riktning mot Kärrtorp.,BUS,180,
+12678997,2026-09-19T07:33:42.977+02:00,2026-09-19T07:33:42.977+02:00,2026-09-19T07:33:42.97+02:00,2027-01-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats flyttad,"Hållplatsläge för Danderyds sjukhus flyttad till Danderyds sjukhus D p.g.a. begränsat utrymme.
+Gäller tillsvidare.",BUS,676; 696,Danderyds sjukhus
+12692904,2026-09-21T04:58:35.687+02:00,2026-09-21T04:58:35.687+02:00,2026-09-21T04:58:35.68+02:00,2026-11-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 124 stannar inte vid Abrahamsbergsvägen på grund av vägarbete från och med 2026-09-21 kl 4:57.
+Detta gäller till och med 2026-11-30 kl 17:00.
+Du kan resa från hållplats Rörläggarvägen",BUS,124,Abrahamsbergsvägen
+12697865,2026-09-21T12:01:49.48+02:00,2026-09-21T12:01:49.48+02:00,2026-09-28T06:00:00+02:00,2026-12-18T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Strandbergsgatan flyttad,"Hållplats Strandbergsgatan är flyttad början av Strandbergsgatan för buss linje 56 mot Stora Essingen och 74 mot Sickla udde från och med 2026-09-28 pga vägarbete.
+Detta planeras pågå till och med 2026-12-18.",BUS,56; 74,Strandbergsgatan
+12697871,2026-09-21T12:02:27.747+02:00,2026-09-21T12:02:27.747+02:00,2026-09-28T06:00:00+02:00,2026-12-18T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Strandbergsgatan flyttad,"Hållplats Strandbergsgatan är flyttad början av Strandbergsgatan för buss linje 56 mot Hornsberg och 74 mot Hornsberg från och med 2026-09-28 pga vägarbete.
+Detta planeras pågå till och med 2026-12-18.",BUS,56; 74,Strandbergsgatan
+12699076,2026-09-21T13:53:23.8+02:00,2026-09-21T13:53:23.8+02:00,2026-09-21T13:53:23.79+02:00,2027-09-30T14:52:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplatsflytt Träkvista,Hållplats Träkvista i riktning mot Skärvik är flyttad cirka 100 meter framåt pga vägarbete.,BUS,401; 491; 801; 802; 803; 804; 805; 814; 816; 817; 819; 820; 821; 822; 823; 873; 875; 890,
+12373237,2026-09-22T05:39:43.997+02:00,2026-09-22T05:39:43.997+02:00,2026-09-22T05:39:43.993+02:00,2026-11-11T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"buss linje 506 stannar inte vid Ursviksvägen på grund av vägarbete från och med 2026-08-24 kl 6:00.
+Detta gäller till och med 2026-11-11 kl 17:00.
+",BUS,506,Ursviksvägen
+12716943,2026-09-22T20:41:23.807+02:00,2026-09-22T20:41:23.807+02:00,2026-10-01T05:00:00+02:00,2026-11-27T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Skarpövägen,"Hållplats Skarpövägen är flyttad västerut, upp för backen ca 30 meter för buss linje 444 mot Slussen, 446 mot Glasbruksgatan, 471 mot Slussen och 496 mot Orminge centrum från och med 2026-10-01 på grund av vägarbete. Detta planeras pågå till och med 2026-11-27.",BUS,444; 446; 471; 496,
+12723090,2026-09-23T10:19:18.4+02:00,2026-09-23T10:19:18.4+02:00,2026-10-01T05:00:00+02:00,2027-01-10T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Henriksdal,Hållplats Henriksdal är flyttad avgår från Henriksdalviadukten  för buss linje 402 mot Medborgarplatsen via Slussen från och med 2026-10-01 på grund av vägarbete. Detta planeras pågå till och med 2027-01-10.,BUS,402,
+12744677,2026-09-25T04:49:38.287+02:00,2026-09-25T04:49:38.287+02:00,2026-09-25T04:49:38.287+02:00,2026-12-18T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Buss linje 952 mot  stannar inte vid Lundagatan och Lunda äldrecentrum  på grund av vägarbete från och med 2026-09-25 kl 4:44.
+Detta gäller preliminärt till och med 2026-12-18 kl 17:00 och kan komma att ändras.
+Tillfällig hållplats: Armegatan.",BUS,952,
+12745686,2026-09-25T06:36:13.587+02:00,2026-09-25T06:36:13.587+02:00,2026-09-25T06:36:13.58+02:00,2026-12-06T07:32:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Hållplatserna Arlanda terminal 2 och 3 indragna p.g.a. framkomlighetsproblem. Resenärer hänvisas till hållplats Sky City.,BUS,579; 583; 589; 593,Arlanda terminal 2 och 3
+12780546,2026-09-28T13:58:23.813+02:00,2026-09-28T13:58:23.813+02:00,2026-09-28T13:58:23.81+02:00,2026-11-13T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 517 mot Spånga station stannar inte vid Mariehamnsgatan på grund av vägarbete från och med 2026-09-28 kl 13:56.
+Detta gäller till och med 2026-11-13 kl 17:00.
+Du kan resa från hållplats Akalla",BUS,517,Mariehamnsgatan
+12806078,2026-09-30T11:43:13.703+02:00,2026-09-30T11:43:13.703+02:00,2026-09-30T11:43:13.7+02:00,2026-12-23T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 908 stannar inte vid Krikongränd på grund av vägarbete från och med 2026-09-30 kl 11:39.
+Detta gäller till och med 2026-12-23 kl 17:00.
+",BUS,908,Krikongränd
+12821237,2026-10-01T15:21:29.47+02:00,2026-10-01T15:21:29.47+02:00,2026-10-12T05:00:00+02:00,2026-11-29T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"168 mot Gullmarsplan stannar inte vid Asplången, Valla torg, Idlången och Bråviksvägen från och med 05:00 på grund av vägarbete.
+Detta beräknas pågå till och med 22:00",BUS,168,
+10144381,2026-10-01T15:27:37.65+02:00,2026-10-01T15:27:37.65+02:00,2026-10-01T15:27:37.643+02:00,2026-12-01T18:00:00+01:00,IN_PUBLISH_WINDOW,sv,Saltsjöbanan trafikeras av både tåg och bussar,"Saltsjöbanan trafikeras av både tåg och bussar.
+Så här går tågen:
+• Linje 25 går Saltsjö-Järla – Saltsjöbaden.
+• Linje 26 går Igelboda – Solsidan.
+Mellan Saltsjö-Järla och Slussen hänvisas resenärer till ordinarie busstrafik till/från hållplats Järla station. 
+
+Bussar förstärker tågtrafiken och går enligt följande:
+• Linje 25M går Glasbruksgatan (Slussen) – Henriksdal – Nacka trafikplats – Fisksätra – Saltsjöbaden.
+• Linje 26M går Glasbruksgatan (Slussen) – Henriksdal – Nacka trafikplats – Fisksätra – Solsidan.
+• Linje 26C går Solsidan – Tippen – Nacka trafikplats – Henriksdal – Cityterminalen (går endast under morgonrusningarna, mot Cityterminalen).
+
+Använd reseplaneraren för att hitta det bästa alternativet för din resa.
+Läs mer under avsnittet Trafikinformation på sl.se. ",TRAM,25; 26,
+10250129,2026-10-01T15:27:57.577+02:00,2026-10-01T15:27:57.577+02:00,2026-10-01T15:27:57.57+02:00,2026-12-01T18:00:00+01:00,IN_PUBLISH_WINDOW,sv,Skylt ur funktion vid Igelboda,"Den elektroniska skylten på spår 2B vid Igelboda är ur funktion sedan 2025-06-17 på grund av tekniskt fel.
+
+För information om avgångstider, vänligen se tidtabell på hållplatsen eller sök din resa på sl.se eller i SL-appen.
+
+Prognos saknas för när felet kan vara avhjälpt.",TRAM,25,Igelboda
+12848187,2026-10-04T09:29:29.707+02:00,2026-10-04T09:29:29.707+02:00,2026-10-04T09:29:29.7+02:00,2027-01-10T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Anneboda,Hållplats Anneboda är flyttad ca 100 meter framåt  för buss linje 165 mot Liljeholmen från och med 2026-10-03 på grund av säkerhet. Detta planeras pågå till och med 2027-01-10.,BUS,165,
+12854457,2026-10-05T05:35:43.31+02:00,2026-10-05T05:35:43.31+02:00,2026-10-07T07:00:00+02:00,2026-11-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Naturhistoriska riksmuseet flyttad,"Hållplats Naturhistoriska riksmuseet är flyttad 40 meter framåt i färdriktningen för buss linje 50 mot Stora Lappkärrsberget från och med 2026-10-07 pga vägarbete.
+Detta planeras pågå till och med 2026-11-30.",BUS,50,Naturhistoriska riksmuseet
+12858866,2026-10-05T13:11:39.973+02:00,2026-10-05T13:11:39.973+02:00,2026-10-07T00:00:00+02:00,2026-12-11T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 540 mot Universitetet-Tensta Centrum stannar inte vid Naturhistoriska riksmuseet på grund av vägarbete från och med 2026-10-07 kl 0:00.
+Detta gäller till och med 2026-12-11 kl 23:59.
+",BUS,540,Naturhistoriska riksmuseet
+12858903,2026-10-05T13:17:56.757+02:00,2026-10-05T13:17:56.757+02:00,2026-10-08T05:00:00+02:00,2026-12-04T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Tekniska högskolan flyttad,"Hållplats Tekniska högskolan är flyttad 150 meter framåt i färdriktningen för buss linje 519 mot Tekniska högskolan - Stora Ursvik från och med 2026-10-08 pga vägarbete.
+Detta planeras pågå till och med 2026-12-04.",BUS,519,Tekniska högskolan
+12862859,2026-10-05T18:20:11.277+02:00,2026-10-05T18:20:11.277+02:00,2026-10-07T05:00:00+02:00,2026-10-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,Hållplats Kyrkviken flyttad ca. 40m bakåt riktning  Tyresö centrum pga vägarbete.,BUS,821,Kyrkviken
+12859313,2026-10-06T05:32:05.367+02:00,2026-10-06T05:32:05.367+02:00,2026-10-06T05:32:05.36+02:00,2027-01-10T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Konsumentvägen,Hållplats Konsumentvägen är flyttad ca 100 meter framåt för buss linje 143 mot Älvsjö station från och med 2026-10-06 på grund av vägarbete. Detta planeras pågå till och med 2027-01-10.,BUS,143,
+12868458,2026-10-06T07:33:51.327+02:00,2026-10-06T07:33:51.327+02:00,2026-10-07T05:00:00+02:00,2026-10-31T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Kyrkviken,Hållplats Kyrkviken är flyttad ca 40 meter bakåt  för buss linje 840 mot Rudsjöterrassen från och med 2026-10-07 på grund av vägarbete. Detta planeras pågå till och med 2026-10-31.,BUS,840,
+12869517,2026-10-06T08:56:12.033+02:00,2026-10-06T08:56:12.033+02:00,2026-10-06T08:56:11.953+02:00,2026-12-17T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 2 mot Sofia, 57 mot Sofia, 76 mot N Hammarbyhamnen och 96 mot Sickla udde stannar inte vid Kungsträdgården på grund av vägarbete från och med 2026-10-05 kl 21:00.
+Detta gäller till och med 2026-12-17 kl 5:00.
+Du kan resa från hållplats Karl XII:s torg
+Obs - Detta gäller endast nattetid mellan kl 21.00 och 05.00 måndag - torsdag.",BUS,2; 57; 76; 96,Kungsträdgården
+12871870,2026-10-06T13:33:27.34+02:00,2026-10-06T13:33:27.34+02:00,2026-10-13T05:00:00+02:00,2026-11-13T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 517 mot Spånga station stannar inte vid Mariehamnsgatan och Tavastehusgatan på grund av vägarbete från och med 2026-10-13 kl 5:00.
+Detta gäller till och med 2026-11-13 kl 23:30.
+Du kan resa från hållplats Akalla ",BUS,517,Mariehamnsgatan; Tavastehusgatan
+12871892,2026-10-06T13:36:19.657+02:00,2026-10-06T13:36:19.657+02:00,2026-10-06T13:36:19.653+02:00,2026-11-13T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 517 mot Kista Centrum stannar inte vid Tavastehusgatan på grund av vägarbete från och med 2026-10-13 kl 5:00.
+Detta gäller till och med 2026-11-13 kl 23:30.
+Du kan resa från hållplats Mariehamnagatan ",BUS,517,Tavastehusgatan
+12872006,2026-10-06T13:49:53.757+02:00,2026-10-06T13:49:53.757+02:00,2026-10-13T05:00:00+02:00,2026-11-13T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"Buss linje 518 mot Vällingby och 567 mot Jakobsbergs station stannar inte vid Mariehamnsgatan och Tavastehusgatan på grund av vägarbete.
+",BUS,518; 567,Mariehamnsgatan; Tavastehusgatan
+12883728,2026-10-07T10:24:45.823+02:00,2026-10-07T10:24:45.823+02:00,2026-10-08T07:00:00+02:00,2026-10-31T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,"Hållplats tillfälligt flyttad 150 meter framåt till allen vid terminalutfarten.
+
+Gäller 2026-10-08 från 07:00 -- 2026-11-30.",BUS,639,Tekniska högskolan
+12885342,2026-10-21T21:58:06.837+02:00,2026-10-21T21:58:06.837+02:00,2026-10-21T21:58:06.83+02:00,2026-10-30T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Buss ersätter inställda nattavgångar på linje 43 under v. 41 - 44,"Nattavgångarna på linje 43 mellan ca kl. 00:00 - 05:00 stannar pendeltågen inte vid Jakobsberg och Kallhäll. Det sker även tidtabellsjusteringar mellan Barkarby och Sundbyberg. Detta beror på ett banarbete. 
+
+Pendeltågens inställda avgångar ersätts med buss 43A som trafikerar Kungsängen – Kallhäll – Jakobsberg – Barkarby och omvänt.  
+
+Drabbade avgångar som inte stannar vid Jakobsberg och Kallhäll under perioden: 
+
+Natt mot måndagen den 12 oktober. 
+Västerhaninge mot Kungsängen kl. 23:06. 
+Nynäshamn mot Bålsta kl. 23:18. 
+Västerhaninge mot Bålsta kl. 23:21. 
+Bålsta mot Nynäshamn kl. 23:54. 
+
+Måndag morgon den 12 oktober. 
+Bålsta mot Nynäshamn kl. 04:24. 
+Bro mot Västerhaninge kl. 04:44. 
+
+Natt från måndagen den 12 till fredagen 16 oktober påverkas avgången från Västerhaninge mot Kungsängen kl. 23:06 
+
+Natt mot fredagen 23 oktober. 
+Kungsängen mot Stockholm City kl. 23:50. 
+Bålsta mot Nynäshamn kl. 23:54. 
+
+Natt mot måndagen den 26 till fredagen 30 oktober.  
+Västerhaninge mot Kungsängen kl. 23:06. 
+Västerhaninge mot Bålsta kl. 23:21. 
+
+För att se hur du påverkas kan du söka din resa i SL-appen eller på sl.se. Tänk på att vara ute i god tid, din resa kommer att ta längre tid än vanligt. ",TRAIN,43,
+12933677,2026-10-12T04:45:29.97+02:00,2026-10-12T04:45:29.97+02:00,2026-10-15T07:00:00+02:00,2026-11-05T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Hagstråket flyttad,"Torsdag 15 oktober kl.07:00 –torsdag5november kl.17:00 
+flyttas hållplats Hagstråket i riktning mot Sollentuna station cirka 50
+meter bakåt på grund av ett vägarbete",BUS,514,Hagstråket
+12933762,2026-10-12T04:55:54.757+02:00,2026-10-12T04:55:54.757+02:00,2026-10-12T05:00:00+02:00,2026-11-07T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Hållplats indragen. Resenärer hänvisas till hållplats Kyrkogårdsvägen på Danderydsvägen
+Gäller 2026-10-12 -- 2026-11-06.",BUS,602,Ekeby gård
+12937614,2026-10-12T09:47:40.7+02:00,2026-10-12T09:47:40.7+02:00,2026-10-14T05:00:00+02:00,2026-11-02T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Scheelegatan flyttad,"Hållplats Scheelegatan är flyttad 15 meter bakåt i färdriktningen för buss linje 1 mot Frihamnen och 91 mot Frihamnen från och med 2026-10-14 pga vägarbete.
+Detta planeras pågå till och med 2026-11-02.",BUS,1; 91,Scheelegatan
+12937745,2026-10-12T09:59:22.84+02:00,2026-10-12T09:59:22.84+02:00,2026-10-16T05:00:00+02:00,2026-10-31T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Mårdvägen,Hållplats Mårdvägen är flyttad ca 50 meter bakåt  för buss linje 824 mot Rudsjöterrassen och 840 mot Rudsjöterrassen från och med 2026-10-16 på grund av vägarbete. Detta planeras pågå till och med 2026-10-31.,BUS,824; 840,
+12429932,2026-10-12T17:28:36.41+02:00,2026-10-12T17:28:36.41+02:00,2026-10-12T17:28:36.4+02:00,2026-11-18T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Den södra gångfållan i Galoppfältet är tills vidare avstängd.,Den södra gångfållan i Galoppfältet är tills vidare avstängd pga vägarbete. Resenärer hänvisas till Galoppfältets norra ände.,TRAM,28,Galoppfältet
+12951046,2026-10-13T09:47:50.617+02:00,2026-10-13T09:47:50.617+02:00,2026-10-14T05:00:00+02:00,2027-10-31T05:58:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats.,"Hållplats flyttas 140 meter framåt mot Arninge; 100 meter bakåt mot Vaxholm och mot Åkersberga, ca 120 meter till Svinningevägen.",BUS,670; 680; 681; 683; 698; 699,Kulla vägskäl
+12952427,2026-10-13T12:40:26.39+02:00,2026-10-13T12:40:26.39+02:00,2026-10-19T05:00:00+02:00,2027-04-23T23:55:00+02:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Jarlaberg,Hållplats Jarlaberg är flyttad ca 160 meter på tillfälligt hållplats utanför Bilia  för buss linje 443 mot Slussen och 465 mot Fisksätra från och med 2026-10-19 på grund av vägarbete. Detta planeras pågå till och med 2027-04-23.,BUS,443; 465,
+10902651,2026-10-13T13:25:31.19+02:00,2026-10-13T13:25:31.19+02:00,2026-10-13T13:25:31.183+02:00,2026-11-08T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats Hallonbergsvägen i båda riktningar.,"Buss linje 540 stannar inte vid Hallonbergsvägen  på grund av vägarbete från och med 2026-04-07 kl 10:15.
+Detta gäller till och med 2026-11-08 kl 23:30.
+Du kan resa från hållplats Hallonbergen Centrum.",BUS,540,Hallonbergsvägen
+10902693,2026-10-13T13:26:33.893+02:00,2026-10-13T13:26:33.893+02:00,2026-10-13T13:26:33.89+02:00,2026-11-08T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats Hallonbergsvägen i båda riktningar.,"Buss linje 118 stannar inte vid Hallonbergsvägen på grund av vägarbete från och med 2026-04-07 kl 10:22.
+Detta gäller till och med 2026-11-08 kl 23:30.
+Du kan resa från hållplats Hallonbergen Centrum.",BUS,118,Hallonbergsvägen
+10902715,2026-10-13T13:28:20.167+02:00,2026-10-13T13:28:20.167+02:00,2026-10-13T13:28:20.163+02:00,2026-11-08T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats Hallonbergsvägen i båda riktningar.,"Buss linje 197 stannar inte vid Hallonbergsvägen på grund av vägarbete från och med 2026-04-07 kl 10:24.
+Detta gäller till och med 2026-11-08 kl 23:30.
+Du kan resa från hållplats Hallonbergen Centrum.",BUS,197,Hallonbergsvägen
+10902758,2026-10-13T13:29:39.337+02:00,2026-10-13T13:29:39.337+02:00,2026-10-13T13:29:39.333+02:00,2026-11-08T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats Hallonbergsvägen i båda riktningar.,"Buss linje 199 stannar inte vid Hallonbergsvägen på grund av vägarbete från och med 2026-04-07 kl 10:28.
+Detta gäller till och med 2026-11-08 kl 23:30.
+Du kan resa från hållplats Hallonbergen Centrum.",BUS,199,Hallonbergsvägen
+12955604,2026-10-13T17:20:02.47+02:00,2026-10-13T17:20:02.47+02:00,2026-10-21T00:00:00+02:00,2026-11-13T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Buss linje 115 mot Vällingby-Råcksta-Vällingby mot Vällingby-Råcksta-Vällingby stannar inte vid Jämtlandsgatan och Råcksta på grund av framkomlighetsproblem från och med 2026-10-21 kl 0:00.
+Detta gäller preliminärt till och med 2026-11-13 kl 23:30 och kan komma att ändras.",BUS,115,Jämtlandsgatan; Råcksta
+12960080,2026-10-14T05:14:13.1+02:00,2026-10-14T05:14:13.1+02:00,2026-10-19T22:00:00+02:00,2027-04-23T05:00:00+02:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 93 stannar inte vid Jarlaberg på grund av vägarbete från och med 2026-10-19.
+Detta gäller till och med 2027-04-23.
+Start- och sluthållplatsen är flyttad till en tillfällig hållplats på Jarlabergsvägen utanför Bilia",BUS,93,Jarlaberg
+12978667,2026-10-15T13:56:48.667+02:00,2026-10-15T13:56:48.667+02:00,2026-10-27T08:45:00+01:00,2026-10-27T22:15:00+01:00,IN_PUBLISH_WINDOW,sv,Extrainsatta avgångar,Extrainsatta avgångar den 27 oktober från Solna centrum mot innerstan cirka kl. 20:45-22:15 med anledning av evenemang.,METRO,11,Solna centrum
+10401411,2026-10-15T16:10:29.8+02:00,2026-10-15T16:10:29.8+02:00,2026-10-15T16:10:29.797+02:00,2027-02-24T23:54:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Från 9 mars är hållplats Elektravägen avstängd för linje 
+726 mot Liljeholmen och Marievik.
+Resenärer hänvisas till hållplats Västbergavägen på 
+Kontrollvägen eller till resa med linje 165 mot 
+Liljeholmen.
+Orsaken är omlagd körväg på grund av vägarbete på 
+Elektravägen. Arbetet beräknas pågå till och med 
+24 februari 2027.",BUS,726,
+10401297,2026-10-15T16:10:53.593+02:00,2026-10-15T16:10:53.593+02:00,2026-10-15T16:10:53.587+02:00,2027-02-24T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Från 9 mars är hållplats Kontrollvägen avstängd för linje 726 i båda riktningarna.
+Resenärer hänvisas till hållplats Västbergavägen på Kontrollvägen.
+Orsaken är omlagd körväg på grund av vägarbete på Elektravägen. Arbetet beräknas pågå till och med 24 februari 2027.Sök din resa på sl.se eller i SL-appen",BUS,726,
+12961982,2026-10-16T04:51:31.953+02:00,2026-10-16T04:51:31.953+02:00,2026-10-23T07:00:00+02:00,2026-12-11T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Salixvägen flyttad,"Måndag 19 oktober kl.07:00 – fredag 11 december kl.17:00 flyttas 
+hållplats Salixvägen i riktning mot Spånga station ca 90 m bakåt på grund 
+av ett vägarbete.",BUS,117,Salixvägen
+12991397,2026-10-16T13:57:57.64+02:00,2026-10-16T13:57:57.64+02:00,2026-10-16T13:57:57.64+02:00,2026-11-30T18:00:00+01:00,IN_PUBLISH_WINDOW,sv,Bussar ersätter spårvagnarna mellan Käppala och Gåshaga brygga på vardagar under rusningstid,"Från 17 augusti 2026 fram till sommaren 2027 ersätter bussar spårvagnarna mellan Käppala och Gåshaga brygga på vardagar cirka kl. 6:45-9:10 och kl 15.15-19:00 på grund av underhållsarbete på spårvagnarna. Övrig tid trafikerar spårvagnarna hela sträckan Ropsten – Gåshaga brygga enligt ordinarie tidtabell.
+
+Så här går trafiken på vardagar under morgon och eftermiddag:
+• Spårvagnarna går Ropsten – Käppala i båda riktningar.
+• Ersättningsbuss 21B går Käppala – Gåshaga strand – Gåshaga – Käppala i ringlinje.
+
+Vid Käppala sker byte mellan spårvagn och buss. Ersättningsbussarna avgår från hållplats Käppala station på Gåshagaleden. Bytestiden mellan spårvagn och buss är cirka 2-3 minuter.
+
+Under övrig tid på vardagar och på helgdagar trafikerar spårvagnarna hela Lidingöbanan enligt ordinarie tidtabell.
+
+Använd reseplaneraren för att hitta det bästa alternativet för din resa.
+
+För dig som vill veta mer:
+Spårvagnarna rustas upp för att kunna fortsätta gå i trafik i många år framöver. Trafiken ersätts med buss mellan Käppala och Gåshaga för att trafiken mellan Käppala och Ropsten ska kunna bedrivas enligt ordinarie tidtabell under rusningstid, den tid då många vill resa samtidigt.",TRAM,21,
+12992363,2026-10-16T15:15:08.433+02:00,2026-10-16T15:15:08.433+02:00,2026-10-16T15:15:08.427+02:00,2026-12-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Sabbatsbergs sjukhus flyttad,"Hållplats Sabbatsbergs sjukhus är flyttad till Dalagatan och delar tillfälligt hållplats med linje 61 i färdriktningen för buss linje 53 mot Henriksdalsberget från och med 2026-10-14 pga vägarbete.
+Detta planeras pågå till och med 2026-12-30.",BUS,53,Sabbatsbergs sjukhus
+12992377,2026-10-16T15:16:18.257+02:00,2026-10-16T15:16:18.257+02:00,2026-10-21T05:30:00+02:00,2026-12-30T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Observatoriegatan flyttad,"Hållplats Observatoriegatan är flyttad 60 meter framåt i färdriktningen för buss linje 53 mot Karolinska inst från och med 2026-10-21 pga vägarbete.
+Detta planeras pågå till och med 2026-12-30.",BUS,53,Observatoriegatan
+13005080,2026-10-17T21:22:17.91+02:00,2026-10-17T21:22:17.91+02:00,2026-10-17T21:22:17.907+02:00,2026-11-17T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Avstängd hiss i Västerhaninge,"Västerhaninge: Hissen mellan gångtunneln och plattform spår 3 är avstängd sedan 2026-10-17 på grund av tekniskt fel.
+
+Du som ska åka till eller från Västerhaninge i riktning mot Nynäshamn kan åka med pendeltåg 43 mot Stockholm City. De tågen stannar vid spår 1-2 i Västerhaninge där det finns hiss.
+
+Du som ska åka till eller från Västerhaninge i riktning mot Nynäshamn kan ta ordinarie SL-buss 835 som går mellan Handen, Jordbro, Västerhaninge och Tungelsta. 
+
+Sök din resa på sl.se eller i appen för att se vilken väg som passar dig bäst. Välj bort pendeltåg som färdmedel under fliken Anpassa resefilter.
+
+Prognos saknas för när hissen åter beräknas vara i drift.
+
+Tillgänglighetsgarantin gäller. Det innebär att du som är helt beroende av att hissar eller rulltrappor fungerar för att kunna resa kan få hjälp med att resa vidare till en station där hissen fungerar.
+
+För mer information om tillgängligheten i Västerhaninge kan du kontakta SL på telefonnummer 020-120 20 22. Personal specialutbildad om tillgängligheten i SL-trafiken finns att nå dygnet runt, alla dagar i veckan.",TRAIN,43,Västerhaninge
+13007483,2026-10-18T07:45:50.96+02:00,2026-10-18T07:45:50.96+02:00,2026-10-25T12:00:00+01:00,2026-10-30T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Buss ersätter pendeltågen Flemingsberg - Södertälje centrum natt och tidig morgon den 26-30 oktober,"Pendeltågen på linje 40 och 41 är inställda mellan Flemingsberg och Södertälje centrum natt och tidig morgon kl. 00:00-05:00 den 26-30 oktober. Buss ersätter de inställda tågen på sträckan. Detta beror på ett banarbete. 
+ 
+Såhär går ersättningstrafiken: 
+Buss 40S går Flemingsberg – Södertälje centrum och omvänt. Bussen stannar på alla mellanliggande stationer. 
+
+Buss 40D går Flemingsberg – Östertälje – Södertälje centrum och omvänt. Observera att denna buss endast stannar vid dessa stationer. 
+
+Observera att din resa kan ta längre tid än vanligt. Sök din resa på sl.se eller i SL-appen för att se hur du påverkas. ",TRAIN,40; 41,
+13007912,2026-10-18T09:20:42.693+02:00,2026-10-18T09:20:42.693+02:00,2026-10-19T10:00:00+02:00,2026-10-29T03:00:00+01:00,IN_PUBLISH_WINDOW,sv,Nätterna 27 & 28 oktober från kl.23:00 till trafikdygnets slut ersätts sträckan Åkersberga - Österskär / Österskär - Åkersberga med buss på grund av underhållsarbeten.,"Så här går tågen:
+Linje 28 (Österskärslinjen)
+Nätterna den 27 och 28 oktober vänder sista kvällstågen i Åkersberga där byte till buss kan ske.
+
+Så här går bussen:
+Åkersberga (hållplatsläge D) - Tunagård - Österskär
+Österskär - Tunagård - Åkersberga
+
+Vid Österskär avgår ersättningsbussen mot Åkersberga 15 minuter före tågets ordinarie avgångstid för att hinna ansluta med tåget i Åkersberga.
+
+Använd reseplaneraren för att hitta det bästa alternativet för din resa.",TRAM,28,
+13019879,2026-10-19T13:13:48.207+02:00,2026-10-19T13:13:48.207+02:00,2026-10-19T13:13:48.197+02:00,2026-11-22T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Kristinehamnsgatan,"Hållplats Kristinehamnsgatan är flyttad ca 50 meter framåt för buss linje 181 mot Farsta strand, 185 mot Farsta centrum, 190 mot Farsta strand och 193 mot Farsta strand från och med 2026-10-19 på grund av vägarbete. Detta planeras pågå till och med 2026-11-22.",BUS,181; 185; 190; 193,
+12104907,2026-10-19T13:33:26.517+02:00,2026-10-19T13:33:26.517+02:00,2026-10-19T13:33:26.51+02:00,2026-10-30T16:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplatsen Råsta flyttad,"Måndag 3 augusti kl. 06.00 -fredag 23 oktoberflyttas hållplats Råsta i 
+riktning mot Danderyds sjukhus, Frösundavik, Solna Centrum, Tekniska 
+högskolan och Stockholm C bakåt ca 90 meter på grund av en 
+tillgänglighetsanpassning.",BUS,157,Råsta
+12104937,2026-10-19T13:34:27.693+02:00,2026-10-19T13:34:27.693+02:00,2026-10-19T13:34:27.69+02:00,2026-10-30T16:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplatsen Råsta flyttad,"Måndag 3 augusti kl. 06.00 -söndag 16 augusti flyttas hållplats Råsta i 
+riktning mot Danderyds sjukhus, Frösundavik, Solna Centrum, Tekniska 
+högskolan och Stockholm C bakåt ca 90 meter på grund av en 
+tillgänglighetsanpassning.",BUS,505,Råsta
+12104957,2026-10-19T13:35:51.933+02:00,2026-10-19T13:35:51.933+02:00,2026-10-19T13:35:51.9+02:00,2026-10-30T16:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplatsen Råsta flyttad,"Måndag 3 augusti kl. 06.00 -fredag 23 oktober flyttas hållplats Råsta i 
+riktning mot Danderyds sjukhus, Frösundavik, Solna Centrum, Tekniska 
+högskolan och Stockholm C bakåt ca 90 meter på grund av en 
+tillgänglighetsanpassning.",BUS,519,Råsta
+12104921,2026-10-19T13:36:38.757+02:00,2026-10-19T13:36:38.757+02:00,2026-10-19T13:36:38.75+02:00,2026-10-30T16:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplatsen Råsta flyttad,"Måndag 3 augusti kl. 06.00 -fredag 23 oktober flyttas hållplats Råsta i 
+riktning mot Danderyds sjukhus, Frösundavik, Solna Centrum, Tekniska 
+högskolan och Stockholm C bakåt ca 90 meter på grund av en 
+tillgänglighetsanpassning.",BUS,501,Råsta
+13033422,2026-10-20T12:36:26.047+02:00,2026-10-20T12:36:26.047+02:00,2026-10-20T12:36:26.04+02:00,2026-12-13T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,Buss linje 835 mot Tungelsta och 893 mot Tungelsta stannar inte vid Mulstavägen sedan  2026-10-20 kl.08:00 pga vägarbete. Detta beräknas pågå till ca 2026-12-13 kl. 23:30. Resenärer hänvisas till alternativa hållplats Håga  och Holmvretsvägen.,BUS,835; 893,
+13033717,2026-10-20T13:15:33.133+02:00,2026-10-20T13:15:33.133+02:00,2026-10-25T21:00:00+01:00,2026-10-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 504 stannar inte vid Gesällvägen mot Rissne på grund av vägarbete från och med 2026-10-25 kl 21:00.
+Detta gäller till och med 2026-10-30 kl 17:00.
+Du kan resa från hållplats Hallonbergen.",BUS,504,Gesällvägen
+13033748,2026-10-20T13:22:07.243+02:00,2026-10-20T13:22:07.243+02:00,2026-10-25T17:00:00+01:00,2026-10-30T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 540 stannar inte vid Gesällvägen mot Universitetet  på grund av vägarbete från och med 2026-10-25 kl 17:00.
+Detta gäller till och med 2026-10-30 kl 17:00.
+Du kan resa från hållplats Hallonbergen.",BUS,540,Gesällvägen
+13034839,2026-10-20T15:16:26.107+02:00,2026-10-20T15:16:26.107+02:00,2026-10-20T15:16:26.1+02:00,2026-12-13T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 835 mot Tungelsta, 848 mot Spångbro och 893 mot Tungelsta stannar inte vid Mulstavägen sedan  05:00 pga vägarbete. Detta beräknas pågå till ca 23:59. Resenärer hänvisas till hållplatserna Håga samt Holmvretsvägen.",BUS,835; 848; 893,
+13041372,2026-10-21T05:46:00.193+02:00,2026-10-21T05:46:00.193+02:00,2026-10-21T05:46:00.187+02:00,2026-12-30T17:00:37+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Sabbatsbergs sjukhus flyttad,"Hållplats Sabbatsbergs sjukhus är flyttad till Dalagatan där hållplats delas med linje 61 i färdriktningen för buss linje 2 mot Norrtull, 53 mot Karolinska inst och 57 mot Frösundavik från och med 2026-10-21 pga vägarbete.
+Detta planeras pågå till och med 2026-12-30.",BUS,2; 53; 57,Sabbatsbergs sjukhus
+13045403,2026-10-21T10:45:27.727+02:00,2026-10-21T10:45:27.727+02:00,2026-10-21T10:45:27.717+02:00,2026-11-02T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats.,"Hållplats flyttad tillfälligt 125 meter bakåt p.g.a. vägarbete.
+Detta gäller 2026-10-21 -- 2026-11-01.",BUS,651; 969,Vårgatan
+9599742,2026-10-21T11:39:58.313+02:00,2026-10-21T11:39:58.313+02:00,2026-10-21T11:39:58.29+02:00,2026-12-11T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Omlagd körväg,"Måndag 5 januari – fredag 3 Juli  får linje 955 en omlagd körväg på grund 
+av ett vägarbete på Skyttevägen som kommer vara total avstängd.
+Indragen hållplats: Norra Edsberg",BUS,955,Norra Edsberg
+13051473,2026-10-21T19:26:15.453+02:00,2026-10-21T19:26:15.453+02:00,2026-10-26T18:00:00+01:00,2026-10-28T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 520, 525 och 592 stannar inte vid Tunbergsskolan på grund av vägarbete från och med 2026-10-26 kl 18:00.
+Detta gäller till och med 2026-10-28 kl 5:00.",BUS,520; 525; 592,Tunbergsskolan
+11113171,2026-10-22T05:57:32.047+02:00,2026-10-22T05:57:32.047+02:00,2026-10-22T05:57:32.033+02:00,2026-12-01T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 784 och 788 har omlagd körväg och stannar inte vid Smedjan och Överjärna kyrka på grund av vägarbete. Hållplats Skäve flyttas till Rönnvägen. Resenärer hänvisas till Järna station.
+
+Beräknas pågå till 1/12-26",BUS,784; 788,Smedjan; Överjärna kyrka
+12326196,2026-10-22T09:03:41.213+02:00,2026-10-22T09:03:41.213+02:00,2026-10-22T09:03:41.2+02:00,2026-11-06T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Vultejusvägen flyttad,"Hållplats Vultejusvägen är flyttad 120  meter framåt  i färdriktningen för buss linje 117 mot Brommaplan från och med 2026-08-24 pga vägarbete.
+Detta planeras pågå till och med 2026-11-06.",BUS,117,Vultejusvägen
+12326236,2026-10-22T09:04:17.573+02:00,2026-10-22T09:04:17.573+02:00,2026-10-22T09:04:17.57+02:00,2026-11-06T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Vultejusvägen flyttad,"Hållplats Vultejusvägen är flyttad 55  meter bakåt  i färdriktningen för buss linje 117 mot Spånga station från och med 2026-08-24 pga vägarbete.
+Detta planeras pågå till och med 2026-11-06.",BUS,117,Vultejusvägen
+12933768,2026-10-22T13:45:25.61+02:00,2026-10-22T13:45:25.61+02:00,2026-10-22T13:45:25.593+02:00,2026-11-23T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 505 mot Solna centrum stannar inte vid Trappgränd på grund av vägarbete från och med 2026-10-15 kl 7:00.
+Detta gäller till och med 2026-11-23 kl 17:00.
+Du kan resa från hållplats Östervägen",BUS,505,Trappgränd
+12326271,2026-10-22T14:07:17.04+02:00,2026-10-22T14:07:17.04+02:00,2026-10-22T14:07:17.033+02:00,2026-11-06T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Spånga gymnasium flyttad,"Hållplats Spånga gymnasium är flyttad 65  meter framåt  i färdriktningen för buss linje 117 mot Brommaplan från och med 2026-08-24 pga vägarbete.
+Detta planeras pågå till och med 2026-11-06.",BUS,117,Spånga gymnasium
+12666703,2026-10-22T14:12:20.013+02:00,2026-10-22T14:12:20.013+02:00,2026-10-22T14:12:19.997+02:00,2026-11-06T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats Spånga gymnasium flyttad,"Hållplats Spånga gymnasium är flyttad 40 meter bakåt för buss linje 117 mot Spånga station från och med 2026-09-18 pga vägarbete.
+Detta planeras pågå till och med 2026-11-06.",BUS,117,Spånga gymnasium
+13062682,2026-10-22T17:38:07.19+02:00,2026-10-22T17:38:07.19+02:00,2026-10-26T05:00:00+01:00,2026-12-14T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss linje 592 mot Stockholm C stannar inte vid Torsplan på grund av vägarbete från och med 2026-10-26 kl 5:00.
+Detta gäller till och med 2026-12-14 kl 5:00.
+Du kan resa från hållplats Karlbergsvägen alternativ S:t Eriksgatan",BUS,592,Torsplan
+13076651,2026-10-23T19:12:58.85+02:00,2026-10-23T19:12:58.85+02:00,2026-10-26T05:00:00+01:00,2026-12-31T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Färnebogatan,"Hållplats Färnebogatan är flyttad ca 50 meter bakåt för buss linje 167 mot Farsta centrum, 181 mot Farsta strand och 184 mot Farsta C via Farsta strand från och med 2026-10-26 på grund av vägarbete. Detta planeras pågå till och med 2026-12-31.",BUS,167; 181; 184,
+13082738,2026-10-24T15:14:38.297+02:00,2026-10-24T15:14:38.297+02:00,2026-10-24T15:14:38.293+02:00,2026-10-31T16:14:22.601+01:00,IN_PUBLISH_WINDOW,sv,Avstängd hiss vid Hallunda,"Hissen vid Hallunda, mot Eriksberg, är avstängd på grund av tekniskt fel. Resenärer hänvisas till hissen mot Eriksberg vid Norsborg. 
+
+Vi saknar prognos för när hissen åter kan vara i drift.
+
+Hissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",METRO,13,Hallunda
+13094722,2026-10-26T05:31:09.41+01:00,2026-10-26T05:31:09.41+01:00,2026-10-26T05:31:09.403+01:00,2026-12-14T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Flyttad hållplats,"Hållplats tillfälligt flyttad till innan vändplatsens infart pga vägarbete.
+Detta gäller 2025-10-26 -- 2026-12-13.",BUS,616,Pilotvägen
+13097745,2026-10-26T09:26:11.46+01:00,2026-10-26T09:26:11.46+01:00,2026-10-26T09:26:11.457+01:00,2026-11-13T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Hållplats  flyttad Farsta centrum,Hållplats Farsta centrum är flyttad ca 40 meter framåt  för buss linje 181 mot Farsta strand och 193 mot Farsta strand från och med 2026-09-23 på grund av vägarbete. Detta planeras pågå till och med 2026-11-13.,BUS,181; 193,
+13108991,2026-10-27T07:25:36.497+01:00,2026-10-27T07:25:36.497+01:00,2026-10-27T07:25:36.493+01:00,2026-10-28T05:10:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,Indragna hållplatser pga fordonsfel.,BUS,802,Gullmarsplan; Norra Sköndal
+13109351,2026-10-27T07:52:27.36+01:00,2026-10-27T07:52:27.36+01:00,2026-10-27T07:52:27.35+01:00,2026-11-02T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Tillfälligt flyttad hållplats.,Hållplatsen är tillfälligt flyttad in på Simpbylevägen.,BUS,656,Roslagens sjukhus
+13109388,2026-10-27T07:55:47.883+01:00,2026-10-27T07:55:47.883+01:00,2026-10-27T07:55:47.873+01:00,2026-11-02T05:00:00+01:00,IN_PUBLISH_WINDOW,sv,Tillfälligt indragna hållplatser.,969: Stannar tillfälligt vid hållplats Utvägen istället för Norrköp.,BUS,656; 969,Brännässkolan; Hamnvägen; Norrköp; Roslagens sjukhus
+13110975,2026-10-27T10:06:22.073+01:00,2026-10-27T10:06:22.073+01:00,2026-10-27T10:06:22.07+01:00,2026-11-06T23:55:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"703 mot Fruängen, 710 mot Skärholmen, 703 mot Sörskogen, 710 mot Sörskogen, 742 mot Huddinge sjukhus och 744 mot Balingsnäs stannar inte vid Kvarnbergsskolan från och med 2026-10-08 på grund av vägarbete.
+Detta beräknas pågå till och med 2026-11-06",BUS,703; 710; 742; 744,
+13059607,2026-10-27T12:28:15.74+01:00,2026-10-27T12:28:15.74+01:00,2026-10-27T12:28:15.733+01:00,2026-10-30T23:59:00+01:00,IN_PUBLISH_WINDOW,sv,Indragna hållplatser,"839 mot Rudsjöterrassen och 839 mot Smådalarö stannar inte vid Skutans gård, Svartbäcksvägen, Skäggsmo, Klockarleden och Torvalla från och med 05:00 på grund av vägarbete.
+Detta beräknas pågå till och med 2026-10 -30 kl.23:59. Resenärer hänvisas till alternativa hållplats Bragevägen och  Albyvägen.",BUS,839,
+13033636,2026-10-27T12:32:13.813+01:00,2026-10-27T12:32:13.813+01:00,2026-10-27T12:32:13.81+01:00,2026-11-03T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Avstängd hiss vid Hallonbergen,"Hallonbergen: Hissen mellan plattformen för tåg mot Akalla och mellanplanet är avstängd pga tekniskt fel. Resenärer i behov av hiss hänvisas till angränsande stationer eller hissen vid den andra plattformen vid Hallonbergen, som nås genom tågbyte.
+
+Vi saknar prognos för när hissen åter kan vara i drift.
+
+Hissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",METRO,11,Hallonbergen
+13112818,2026-10-27T13:37:03.89+01:00,2026-10-27T13:37:03.89+01:00,2026-10-27T13:37:03.88+01:00,2026-10-28T05:10:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,873 Gullmarsplan försenad cirka 12 min pga fordonsfel.,BUS,873,Bollmoraberg; Fårdala skola; Gullmarsplan; Krusboda torg; Lummergången; Masten; Norra Sköndal; Nyfors; Tranbärsvägen; Tyresö centrum; Töresjövägen
+13113048,2026-10-27T14:04:41.65+01:00,2026-10-27T14:04:41.65+01:00,2026-10-27T14:04:41.65+01:00,2026-10-27T22:30:00+01:00,IN_PUBLISH_WINDOW,sv,Extrainsatta spårvagnar,"Med anledning av evenemang på Nationalarenan går extrainsatta spårvagnar från Solna station mot Sickla mellan c:a kl 21:15 och 21:45.
+
+Före och efter evenemanget väntas fler än vanligt att resa med Tvärbanan. Räkna med att det kan vara trångt ombord och var ute i god tid.",TRAM,30,
+12885101,2026-10-27T15:12:25.37+01:00,2026-10-27T15:12:25.37+01:00,2026-10-27T15:12:25.363+01:00,2026-11-04T17:00:00+01:00,IN_PUBLISH_WINDOW,sv,Indragen hållplats,"Buss 127 mot Brommaplan stannar inte vid Gubbkärrsvägen på grund av vägarbete från och med 2026-10-12 kl 7:00.
+Detta gäller till och med 2026-11-04 kl 17:00.
+Du kan resa från hållplats Backskåren.",BUS,127,Gubbkärrsvägen
+13115072,2026-10-27T16:53:43.82+01:00,2026-10-27T16:53:43.82+01:00,2026-10-27T16:53:43.81+01:00,2026-10-28T01:13:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,302 Knalleborg är försenad cirka 5 min pga framkomlighetsproblem,BUS,302,Brommaplan; Brostugan; Drottningholm; Ekebyhov; Ekvägen; Färentunavägen; Kanton; Klövervägen; Knalleborg; Lindö lada; Lovö Edeby; Malmvik; Nockeby; Närlundavägen; Orangeriet; Rånövägen; Tappström; Tillflykten; Träkvista idrottsplats; Vattentornet; Vipphavrevägen; Åkeshovsvägen
+13115079,2026-10-27T16:54:07.573+01:00,2026-10-27T16:54:07.573+01:00,2026-10-27T16:54:07.57+01:00,2026-11-03T23:30:00+01:00,IN_PUBLISH_WINDOW,sv,Avstängd hiss vid Stadion,"En av hissarna vid Stadion, entrén mot Nybrogatan, är avstängd på grund av tekniskt fel. Resenärer i behov av hiss hänvisas till den andra entrén, mot Valhallavägen.
+ 
+Vi saknar prognos för när hissen åter kan vara i drift.
+
+Hissen omfattas av tillgänglighetsgarantin. För mer information om tillgänglighet, kontakta SL på telefonnummer 020-120 20 22.",METRO,14,Stadion
+13117985,2026-10-27T20:46:31.437+01:00,2026-10-27T20:46:31.437+01:00,2026-10-27T20:50:00+01:00,2026-10-27T22:00:00+01:00,EXPIRED,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 161 från Bagarmossen 20:50 mot Majstångsvägen på grund av framkomlighetsproblem.,BUS,161,
+13118005,2026-10-27T20:49:37.46+01:00,2026-10-27T20:49:37.46+01:00,2026-10-27T20:56:00+01:00,2026-10-27T22:05:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 173 från Skarpnäck 20:56 mot Skärholmen på grund av framkomlighetsproblem.,BUS,173,
+13118009,2026-10-27T20:50:00.327+01:00,2026-10-27T20:50:00.327+01:00,2026-10-27T20:50:00.327+01:00,2026-10-27T21:58:00+01:00,EXPIRED,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 474 från Slussen 20:50 mot Hemmesta vägskäl på grund av framkomlighetsproblem.,BUS,474,
+13118038,2026-10-27T20:52:58.147+01:00,2026-10-27T20:52:58.147+01:00,2026-10-27T20:52:58.143+01:00,2026-10-27T22:10:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 422 från Styrmannen 20:51 mot Slussen på grund av framkomlighetsproblem.,BUS,422,
+13118066,2026-10-27T20:57:11.957+01:00,2026-10-27T20:57:11.957+01:00,2026-10-27T20:57:11.953+01:00,2026-10-27T21:57:00+01:00,EXPIRED,sv,Försenad avgång,Försening på ca 5 minuter för Roslagsbanan 28 från Stockholms östra kl 20:24 mot Österskär på grund av signalfel.,TRAM,28,
+13118191,2026-10-27T21:12:46.573+01:00,2026-10-27T21:12:46.573+01:00,2026-10-27T21:12:46.553+01:00,2026-10-28T05:10:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad tur!,L802 avgång kl 21:12 från Tyresö Centrum är ca 10 min sen pga fordons fel !,BUS,802,Bergfotens skola; Bollmoraberg; Granängsringen; Gullmarsplan; Kamomillgränd; Kanelgränd; Koriandergränd; Masten; Norra Sköndal; Nyboda skola; Tyresö centrum; Tyresö gymnasium; Töresjövägen; Vitlöksgränd
+13118195,2026-10-27T21:13:08.9+01:00,2026-10-27T21:13:08.9+01:00,2026-10-27T21:13:08.887+01:00,2026-10-27T22:12:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,Försening på ca 6 minuter för Roslagsbanan 28 från Österskär kl 20:33 mot Stockholms östra på grund av signalfel.,TRAM,28,
+13118219,2026-10-27T21:16:13.23+01:00,2026-10-27T21:16:13.23+01:00,2026-10-27T21:16:13.22+01:00,2026-10-27T22:21:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,Försening på ca 6 minuter för Roslagsbanan 27 från Stockholms östra kl 21:09 mot Kårsta på grund av signalfel.,TRAM,27,
+13118243,2026-10-27T21:18:47.023+01:00,2026-10-27T21:18:47.023+01:00,2026-10-27T21:18:47+01:00,2026-10-27T22:18:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,176 Stenhamra är försenad cirka 6 min pga framkomlighetsproblem,BUS,176,Bergshamra bro; Betlehem; Brommaplan; Brostugan; Danderyds sjukhus; Drottningholm; Ekeberga; Ekebyhov; Eknäs; Ekvägen; Frösunda; Färentunavägen; Fårhagen; Fårhagsplan; Hammargården; Järva krog; Kanton; Kolonnvägen; Lindö lada; Lovö Edeby; Lullehov; Malmvik; Mörby station; Mörbyvägen; Nockeby; Norrbyvägen; Orangeriet; Riksbyvägen; Rosenborg; Solbacka; Solna centrum norra; Solna station; Solna strand - Huvudstaleden; Solnahallen; Stenhamra centrum; Svanhagen; Tappström; Tillflykten; Troxhammar; Törnby; Voltavägen; Västeräng
+13118249,2026-10-27T21:19:24.603+01:00,2026-10-27T21:19:24.603+01:00,2026-10-27T21:19:24.6+01:00,2026-10-27T21:56:00+01:00,EXPIRED,sv,Försenad avgång,Försening upp till 5 minuter för buss linje 176 från Solbacka kl 20:17 mot Mörby station på grund av framkomlighetsproblem.,BUS,176,
+13118261,2026-10-27T21:20:33.327+01:00,2026-10-27T21:20:33.327+01:00,2026-10-27T21:28:00+01:00,2026-10-27T22:18:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 444 från Nämdöstigen 21:28 mot Slussen på grund av framkomlighetsproblem.,BUS,444,
+13118311,2026-10-27T21:26:22.467+01:00,2026-10-27T21:26:22.467+01:00,2026-10-27T21:26:22.46+01:00,2026-10-28T05:10:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad tur!,L802 avgång kl 21:45 från Gullmarsplan är ca 8 min sen pga tekniskt fel!,BUS,801,Almvägen; Alpvägen; Bastuvägen; Björnmossvägen; Bäckalidsvägen; Ekstubben; Gullmarsplan; Norra Sköndal; Nyvägen; Odlingsvägen; Sigfridsborgsskolan; Stavsborgsskolan; Älta centrum; Östra Stensö
+13118313,2026-10-27T21:27:27.49+01:00,2026-10-27T21:27:27.49+01:00,2026-10-27T21:36:00+01:00,2026-10-27T22:32:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 165 från Farsta centrum 21:36 mot Liljeholmen på grund av framkomlighetsproblem.,BUS,165,
+13118327,2026-10-27T21:27:59.933+01:00,2026-10-27T21:27:59.933+01:00,2026-10-27T21:27:59.92+01:00,2026-10-27T22:27:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,Försening på ca 6 minuter för Roslagsbanan 28 från Åkersberga kl 20:46 mot Stockholms östra på grund av signalfel.,TRAM,28,
+13118359,2026-10-27T21:32:18.54+01:00,2026-10-27T21:32:18.54+01:00,2026-10-27T21:42:00+01:00,2026-10-27T22:44:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 742 från Huddinge sjukhus 21:42 mot Rondovägen på grund av framkomlighetsproblem.,BUS,742,
+13118176,2026-10-27T21:32:51.803+01:00,2026-10-27T21:32:51.803+01:00,2026-10-27T21:32:51.8+01:00,2026-10-27T22:19:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 15 minuter för buss linje 25M från Saltsjöbadens station 21:20 mot Glasbruksgatan på grund av framkomlighetsproblem.,BUS,25,
+13118376,2026-10-27T21:34:32.13+01:00,2026-10-27T21:34:32.13+01:00,2026-10-27T21:44:00+01:00,2026-10-27T22:35:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 425 från Styrmannen 21:44 mot Slussen på grund av framkomlighetsproblem.,BUS,425,
+13118404,2026-10-27T21:37:56.69+01:00,2026-10-27T21:37:56.69+01:00,2026-10-27T21:37:56.687+01:00,2026-10-27T22:08:00+01:00,IN_PUBLISH_WINDOW,sv,Försenad avgång,Försening upp till 15 minuter för buss linje 409 från Slussen kl 21:34 mot Ektorps centrum på grund av annat.,BUS,409,
+13118302,2026-10-27T21:39:32.993+01:00,2026-10-27T21:39:32.993+01:00,2026-10-27T21:39:32.99+01:00,2026-10-27T22:28:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 409 från Slussen 21:34 mot Ektorps centrum på grund av framkomlighetsproblem.,BUS,409,
+13118427,2026-10-27T21:42:56.87+01:00,2026-10-27T21:42:56.87+01:00,2026-10-27T21:45:00+01:00,2026-10-27T22:48:00+01:00,IN_PUBLISH_WINDOW,sv,Förseningar,Förseningar upp till 10 minuter för buss linje 474 från Hemmesta vägskäl 21:45 mot Slussen på grund av framkomlighetsproblem.,BUS,474,
+13118463,2026-10-27T21:49:29.653+01:00,2026-10-27T21:49:29.653+01:00,2026-10-27T21:49:29.653+01:00,2026-10-27T22:43:00+01:00,IN_PUBLISH_WINDOW,sv,Ny avgångstid,Avgången från Enbacksskolan kl 21:50 till Sollentuna station är cirka 15 minuter försenad pga vagnbrist.,BUS,514,

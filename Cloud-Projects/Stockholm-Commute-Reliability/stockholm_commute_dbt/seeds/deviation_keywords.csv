@@ -1,0 +1,20 @@
+keyword,cause_category
+indragen hållplats,Stop change
+indragna hållplatser,Stop change
+flyttad hållplats,Stop change
+hållplats flyttad,Stop change
+hållplatsflytt,Stop change
+nytt hållplatsläge,Stop change
+ny sluthållplats,Stop change
+ny starthållplats,Stop change
+förseningar,Delay
+försenad avgång,Delay
+försenad tur,Delay
+omlagd körväg,Route change
+vägarbete,Roadwork
+underhållsarbeten,Roadwork
+ersätter,Replacement service
+inställd,Cancellation
+avstängd hiss,Accessibility
+skylt ur funktion,Equipment failure
+extrainsatta avgångar,Additional service

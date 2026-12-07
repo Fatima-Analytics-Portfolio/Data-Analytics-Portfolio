@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_sl_deviations
+    description: "Swedish SL deviation messages classified by cause category"
+
+    columns:
+      - name: deviation_case_id
+        description: "Unique SL deviation case identifier"
+        data_tests:
+          - not_null
+
+      - name: message_language
+        data_tests:
+          - not_null
+
+      - name: cause_categories
+        description: "Categories assigned using keyword matching"

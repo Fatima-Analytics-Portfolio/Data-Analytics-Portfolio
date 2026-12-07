@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: gold_deviation_category_summary
+    description: "Summary of SL deviation messages by cause category"
+
+    columns:
+      - name: cause_category
+        data_tests:
+          - not_null
+          - unique
+
+      - name: message_count
+        data_tests:
+          - not_null
+
+      - name: total_messages
+        data_tests:
+          - not_null
+
+      - name: percentage_of_messages
+        data_tests:
+          - not_null
