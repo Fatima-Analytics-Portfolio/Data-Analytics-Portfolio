@@ -3,7 +3,7 @@
 ## Sales Dashboard
 
 ### Sales Overview
-![Sales Overview](Sale-Overview.jpeg)
+![Sales Overview](Sale-Overview.jpg)
 
 ### Sales by Customers
-![Sales Customers](Sale-Customers.jpeg)
+![Sales Customers](Sale-Customers.jpg)
