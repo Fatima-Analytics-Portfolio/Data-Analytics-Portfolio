@@ -1,3 +1,9 @@
 # Power BI Projects
 
-My Power BI dashboards and reports.
+## Sales Dashboard
+
+### Sales Overview
+![Sales Overview](Sale-Overview.jpeg)
+
+### Sales by Customers
+![Sales Customers](Sale-Customers.jpeg)
